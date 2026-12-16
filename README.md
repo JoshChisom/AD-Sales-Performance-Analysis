@@ -65,10 +65,11 @@ Analysis of sales distribution across Electronics, Clothing, Sports, Home and Ki
 - Monitor product category performance to support better sales and inventory decisions.
 
 ## Tools and Technologies
-
-- Data Analysis
-- Data Visualization
-- Dashboard Development
+- **SQL:** Data transformation and data cleaning, data preparation, and preliminary analysis.
+- **Tableau:** Interactive dashboard development and business intelligence reporting.
+- **Calculated field :** Creating calculated measures and KPIs, including Total Sales, Return Rate, Click-Through Rate, and Conversion Rate.
+- **Data Analytics:** Sales performance analysis, advertising effectiveness, inventory analysis, and customer demographic analysis.
+- **Data Visualization:** KPI cards, doughnut charts, bar charts, and comparative analysis.
 
 ## Project Outcome
 
